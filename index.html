@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나의 포트폴리오</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- 상단 메뉴 -->
+    <header>
+        <h2>MY PORTFOLIO</h2>
+        <nav>
+            <a href="#profile">자기소개</a>
+            <a href="#interests">관심 분야</a>
+            <a href="#skills">기술 스택</a>
+            <a href="#projects">프로젝트</a>
+            <a href="#goals">목표</a>
+            <a href="#contact">GitHub</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- 메인 화면 -->
+        <section id="about">
+            <h1>안녕하세요!
+                <span class="name-highlight">이주영</span>입니다.
+            </h1>
+            <p>정보보호와 인공지능을 공부하는 대학생입니다.</p>
+            <a href="#projects">프로젝트 보기</a>
+        </section>
+
+        <!-- 상세 자기소개 -->
+        <section id="profile" class="content-section">
+            <h2>About Me</h2>
+            <div class="section-panel">
+                <p>안녕하세요. 정보보호 분야를 공부하며
+                다양한 기술에 관심을 가지고 있는 대학생입니다.</p>
+
+                <p>전공 수업을 통해 네트워크 보안, 인공지능,
+                프로그래밍 등을 학습하고 있으며,
+                배운 이론을 실제 프로젝트에 적용하는
+                경험을 쌓고 있습니다.</p>
+
+                <p>새로운 기술을 배우고 직접 구현하는 과정을 통해
+                문제 해결 능력을 키우고자 합니다.</p>
+            </div>
+        </section>
+
+        <!-- 관심 분야 -->
+        <section id="interests">
+            <h2>My Interests</h2>
+
+            <article>
+                <h3>정보보호</h3>
+                <p>정보와 시스템을 안전하게 보호하는 기술 및
+                다양한 보안 위협과 대응 방법에 관심이 있습니다.</p>
+            </article>
+
+            <article>
+                <h3>인공지능</h3>
+                <p>머신러닝과 데이터 분석을 활용한
+                문제 해결 및 보안 기술에 관심이 있습니다.</p>
+            </article>
+
+            <article>
+                <h3>프로그래밍</h3>
+                <p>다양한 프로그래밍 언어와 개발 환경을 활용하여
+                직접 서비스를 구현하는 방법을 학습하고 있습니다.</p>
+            </article>
+        </section>
+
+        <!-- 기술 스택 -->
+        <section id="skills" class="content-section">
+            <h2>Technical Skills</h2>
+
+            <div class="section-panel">
+                <p>학습 및 실습을 통해 경험한 기술입니다.</p>
+
+                <div class="skill-list">
+                    <span>Python</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>Linux</span>
+                    <span>ROS2</span>
+                    <span>Machine Learning</span>
+                    <span>Network Security</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 프로젝트 -->
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <article>
+                <h3>피싱 URL 탐지 프로젝트</h3>
+                <p>머신러닝을 활용한 정상 및 피싱 URL 분류</p>
+
+                <button class="detail-button" aria-expanded="false">
+                    상세 보기
+                </button>
+
+                <div class="project-detail" hidden>
+                    <p>KNN, 로지스틱 회귀, 결정 트리를 활용하여
+                    피싱 URL을 분류하고 PCA를 적용해
+                    모델별 성능을 비교한 프로젝트입니다.</p>
+                </div>
+            </article>
+
+            <article>
+                <h3>ROS2 보안 프로젝트</h3>
+                <p>로봇 주행 데이터의 프라이버시 보호 연구</p>
+
+                <button class="detail-button" aria-expanded="false">
+                    상세 보기
+                </button>
+
+                <div class="project-detail" hidden>
+                    <p>ROS2 및 TurtleBot3를 활용하여
+                    주행 데이터의 프라이버시 위험을 분석하고
+                    방어 방법을 구현한 프로젝트입니다.</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- 앞으로의 목표 -->
+        <section id="goals" class="content-section">
+            <h2>My Goals</h2>
+
+            <div class="section-panel">
+                <p>정보보호와 인공지능에 대한 이해를 넓히고,
+                다양한 프로젝트 경험을 통해 실무 역량을
+                발전시키고 싶습니다.</p>
+
+                <p>앞으로도 새로운 기술에 꾸준히 도전하며
+                배운 지식을 실제 문제 해결에 활용할 수 있는
+                인재로 성장하는 것이 목표입니다.</p>
+            </div>
+        </section>
+
+        <!-- 연락처 -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <a href="https://github.com/사용자이름"
+            target="_blank"
+            rel="noopener noreferrer">
+                GitHub Profile
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 My Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

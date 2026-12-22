@@ -1,0 +1,288 @@
+
+/* 전체 기본 설정 */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Malgun Gothic", Arial, sans-serif;
+    background-color: #f3f4f6;
+    color: #171717;
+    line-height: 1.7;
+}
+
+/* 상단 메뉴 */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 8%;
+    background-color: #171717;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h2 {
+    color: #c4b5fd;
+    font-size: 20px;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #c4b5fd;
+}
+
+/* 자기소개 영역 */
+#about {
+    background-color: #171717;
+    color: #ffffff;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+#about h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+#about p {
+    color: #d1d5db;
+    font-size: 18px;
+}
+
+#about a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background-color: #7c3aed;
+    color: #ffffff;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+#about a:hover {
+    background-color: #6d28d9;
+}
+
+/* 공통 섹션 */
+section {
+    scroll-margin-top: 110px;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 28px;
+}
+
+/* 관심 분야 영역 */
+#interests {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+#interests h2 {
+    grid-column: 1 / -1;
+}
+
+/* 프로젝트 영역 */
+#projects {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px 60px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+#projects h2 {
+    grid-column: 1 / -1;
+}
+
+/* 카드 디자인 */
+article {
+    background-color: #ffffff;
+    padding: 28px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+article h3 {
+    color: #7c3aed;
+    margin-top: 0;
+}
+
+article p {
+    color: #6b7280;
+}
+
+article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(124, 58, 237, 0.15);
+}
+
+/* 연락처 영역 */
+#contact {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #ffffff;
+}
+
+#contact a {
+    color: #7c3aed;
+    text-decoration: none;
+}
+
+/* 하단 영역 */
+footer {
+    background-color: #171717;
+    color: #d1d5db;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* 모바일 반응형 */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    #about {
+        padding: 70px 20px;
+    }
+
+    #about h1 {
+        font-size: 30px;
+    }
+
+    #interests,
+    #projects {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        scroll-margin-top: 140px;
+    }
+}
+
+/* 프로젝트 상세 보기 버튼 */
+.detail-button {
+    background-color: #7c3aed;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.detail-button:hover {
+    background-color: #6d28d9;
+}
+
+/* 프로젝트 상세 내용 */
+.project-detail {
+    margin-top: 18px;
+    padding: 15px;
+    background-color: #f3f4f6;
+    border-left: 3px solid #7c3aed;
+    border-radius: 5px;
+}
+
+
+/* 이름 색상 강조 */
+.name-highlight {
+    color: #c4b5fd;
+}
+
+/* 추가 자기소개 섹션 */
+.content-section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* 자기소개 및 목표 카드 */
+.section-panel {
+    background-color: #ffffff;
+    padding: 30px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.section-panel p {
+    color: #4b5563;
+}
+
+/* 기술 스택 배치 */
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+/* 기술 스택 개별 디자인 */
+.skill-list span {
+    background-color: #ede9fe;
+    color: #6d28d9;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.skill-list span:hover {
+    background-color: #7c3aed;
+    color: #ffffff;
+}
+
+/* 모바일 메뉴 및 여백 수정 */
+@media (max-width: 768px) {
+    .section-panel {
+        padding: 20px;
+    }
+
+    header nav {
+        gap: 10px;
+    }
+
+    section {
+        scroll-margin-top: 170px;
+    }
+}
+
